@@ -1,0 +1,22 @@
+/* src/components/DisciplinePerformanceChart/DisciplinePerformanceChart.css */
+
+.discipline-chart-container {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  margin-bottom: 24px;
+}
+
+/* Стили для тултипа — улучшим читаемость */
+.tooltip-title {
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #1f2937;
+}
+
+.tooltip-students {
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: 4px;
+}

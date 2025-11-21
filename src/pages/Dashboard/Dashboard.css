@@ -1,0 +1,118 @@
+/* src/pages/Dashboard/Dashboard.css */
+.dashboard-layout {
+  min-height: 100vh;
+  display: flex;
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0e7ff 50%, #fae8ff 100%);
+}
+
+.sidebar {
+  width: 260px;
+  background: white;
+  border-right: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.05);
+}
+
+.sidebar-header {
+  padding: 1.5rem;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.logo {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(to bottom right, #8b5cf6, #3b82f6);
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.logo-icon { width: 24px; height: 24px; color: white; }
+.sidebar-header h1 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+.user-name {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.sidebar-nav {
+  flex: 1;
+  padding: 1rem;
+}
+.nav-item, .nav-active {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  transition: all 0.2s;
+  border: none;
+  background: none;
+  cursor: pointer;
+  text-align: left;
+}
+.nav-item:hover { background: #f3f4f6; }
+.nav-active {
+  background: linear-gradient(to right, #8b5cf6, #3b82f6);
+  color: white;
+}
+.nav-active:hover { opacity: 0.9; }
+.nav-icon { width: 20px; height: 20px; }
+
+.sidebar-footer {
+  padding: 1rem;
+  border-top: 1px solid #e5e7eb;
+}
+.logout-button {
+  width: 100%;
+  color: #dc2626;
+  font-weight: 500;
+}
+.logout-button:hover {
+  background: #fee2e2;
+  border-radius: 0.75rem;
+}
+
+.main-content {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.coming-soon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  text-align: center;
+  color: #6b7280;
+}
+.coming-soon-icon {
+  width: 80px;
+  height: 80px;
+  background: #e0e7ff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+.coming-soon-icon svg {
+  width: 40px;
+  height: 40px;
+  color: #8b5cf6;
+}
+.coming-soon h2 {
+  font-size: 1.75rem;
+  color: #374151;
+  margin-bottom: 0.5rem;
+}
